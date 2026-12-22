@@ -34,7 +34,7 @@ cd ~/ai_tools/llama.cpp
 ```
 Проверка готовности:
 ```bash
-curl http://127.0.0
+curl http://127.0.0.1:8080/health
 # Ожидаемый ответ: {"status":"ok"}
 ```
 
